@@ -1,0 +1,13 @@
+{
+  "name": "blanket-war",
+  "private": true,
+  "description": "BLANKET WAR - OOC static page: a night in one bed, replayed in 3D",
+  "scripts": {
+    "bake": "node tools/bake.mjs", "build": "python3 tools/build.py",
+    "serve": "python3 -m http.server 8811"
+  },
+  "devDependencies": {
+    "meshoptimizer": "^1.3.0",
+    "three": "0.160.0"
+  }
+}
